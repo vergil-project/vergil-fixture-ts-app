@@ -14,6 +14,7 @@ import { squeeze } from "../src/commands/squeeze.js";
 import { sum } from "../src/commands/sum.js";
 import { trim } from "../src/commands/trim.js";
 import { upper } from "../src/commands/upper.js";
+import { vowels } from "../src/commands/vowels.js";
 import { words } from "../src/commands/words.js";
 import { CommandError } from "../src/context.js";
 import { parseInteger } from "../src/integers.js";
@@ -250,6 +251,22 @@ describe("palindrome", () => {
   it("keeps an emoji sequence whole", () => {
     const family = "\u{1F468}\u200D\u{1F469}\u200D\u{1F467}";
     expect(palindrome(`a${family}a`)).toBe(true);
+  });
+});
+
+describe("vowels", () => {
+  it("is 0 for empty text", () => {
+    expect(vowels("")).toBe(0);
+  });
+
+  it("counts the vowels in either case", () => {
+    expect(vowels("Ada Lovelace")).toBe(6);
+    expect(vowels("AEIOUaeiou")).toBe(10);
+  });
+
+  it("ignores y and non-letters", () => {
+    expect(vowels("rhythm, 123!")).toBe(0);
+    expect(vowels("yY")).toBe(0);
   });
 });
 

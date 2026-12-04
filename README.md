@@ -25,7 +25,7 @@ adds one small increment.
 
 ## Overview
 
-The program, `vergil-fixture-ts-app`, has fifteen subcommands:
+The program, `vergil-fixture-ts-app`, has sixteen subcommands:
 
 | Command                | Prints                                    |
 | ---------------------- | ----------------------------------------- |
@@ -43,6 +43,7 @@ The program, `vergil-fixture-ts-app`, has fifteen subcommands:
 | `trim TEXT`            | `TEXT` without surrounding whitespace     |
 | `squeeze TEXT`         | `TEXT` with its whitespace collapsed      |
 | `palindrome TEXT`      | `true` if `TEXT` reads the same reversed  |
+| `vowels TEXT`          | the number of vowels in `TEXT`            |
 | `info`                 | the program's name and version as JSON    |
 
 It exercises:
