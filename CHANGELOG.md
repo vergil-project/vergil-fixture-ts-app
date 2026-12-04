@@ -5,6 +5,18 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/)
 and this project adheres to [Semantic Versioning](https://semver.org/).
 
+## [0.1.12] - 2026-12-04
+
+### Chores
+
+- npm update
+- update dev dependencies so the audit check passes (#119)
+- sync the managed files with the released templates (#120)
+
+### Features
+
+- add the vowels subcommand (#121)
+
 ## [0.1.11] - 2026-11-28
 
 ### Chores
