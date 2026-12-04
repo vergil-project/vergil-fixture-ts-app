@@ -197,6 +197,7 @@
     GitHub
   </div>
 </a>
+<a class="vrg-hub-link" href="https://vergil-project.github.io/docs/">Vergil project docs</a>
       </div>
     
   </nav>
@@ -313,6 +314,7 @@
     GitHub
   </div>
 </a>
+<a class="vrg-hub-link" href="https://vergil-project.github.io/docs/">Vergil project docs</a>
     </div>
   
   <ul class="md-nav__list" data-md-scrollfix>
@@ -603,6 +605,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#vowels" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        vowels
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#info" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -813,6 +826,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#vowels" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        vowels
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#info" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -906,6 +930,10 @@
 <tr>
 <td><a href="#palindrome"><code>palindrome TEXT</code></a></td>
 <td><code>true</code> if <code>TEXT</code> reads the same reversed</td>
+</tr>
+<tr>
+<td><a href="#vowels"><code>vowels TEXT</code></a></td>
+<td>the number of vowels in <code>TEXT</code></td>
 </tr>
 <tr>
 <td><a href="#info"><code>info</code></a></td>
@@ -1062,6 +1090,13 @@ its leading and trailing whitespace is dropped. Whitespace is the same as for
 characters reversed, characters counted as for <a href="#reverse"><code>reverse</code></a>. The
 comparison is exact: case, spaces and punctuation all count, so <code>Level</code> is
 not a palindrome. Empty text and a single character are.</p>
+<h2 id="vowels">vowels<a class="headerlink" href="#vowels" title="Permanent link">&para;</a></h2>
+<div class="highlight"><pre><span></span><code><span class="gp">$ </span>vergil-fixture-ts-app<span class="w"> </span>vowels<span class="w"> </span><span class="s2">"Ada Lovelace"</span>
+<span class="go">6</span>
+</code></pre></div>
+<p><code>TEXT</code> is required. It counts the vowels: the letters a, e, i, o and u, in
+either case. <code>y</code> is not counted, and neither are non-letters or letters
+outside ASCII.</p>
 <h2 id="info">info<a class="headerlink" href="#info" title="Permanent link">&para;</a></h2>
 <div class="highlight"><pre><span></span><code><span class="gp">$ </span>vergil-fixture-ts-app<span class="w"> </span>info
 <span class="go">{"name":"vergil-fixture-ts-app","version":"0.1.0"}</span>
