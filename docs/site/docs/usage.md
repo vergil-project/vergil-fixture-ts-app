@@ -20,6 +20,7 @@ vergil-fixture-ts-app [options] [command]
 | [`trim TEXT`](#trim)               | `TEXT` without surrounding whitespace     |
 | [`squeeze TEXT`](#squeeze)         | `TEXT` with its whitespace collapsed      |
 | [`palindrome TEXT`](#palindrome)   | `true` if `TEXT` reads the same reversed  |
+| [`vowels TEXT`](#vowels)           | the number of vowels in `TEXT`            |
 | [`info`](#info)                    | the program's name and version as JSON    |
 
 `--help` (`-h`) prints the commands, and `--version` (`-V`) prints the
@@ -230,6 +231,17 @@ false
 characters reversed, characters counted as for [`reverse`](#reverse). The
 comparison is exact: case, spaces and punctuation all count, so `Level` is
 not a palindrome. Empty text and a single character are.
+
+## vowels
+
+```console
+$ vergil-fixture-ts-app vowels "Ada Lovelace"
+6
+```
+
+`TEXT` is required. It counts the vowels: the letters a, e, i, o and u, in
+either case. `y` is not counted, and neither are non-letters or letters
+outside ASCII.
 
 ## info
 
