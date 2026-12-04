@@ -14,6 +14,7 @@ import * as squeeze from "./squeeze.js";
 import * as sum from "./sum.js";
 import * as trim from "./trim.js";
 import * as upper from "./upper.js";
+import * as vowels from "./vowels.js";
 import * as words from "./words.js";
 
 /** A subcommand module: it adds its command to the program. */
@@ -37,5 +38,6 @@ export const subcommands: readonly Subcommand[] = [
   trim,
   squeeze,
   palindrome,
+  vowels,
   info,
 ];
