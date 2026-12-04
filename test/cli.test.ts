@@ -76,6 +76,10 @@ describe("run", () => {
     expect(runCaptured(["palindrome", "Ada"])).toEqual({ code: 0, out: "false\n", err: "" });
   });
 
+  it("prints the number of vowels in the text", () => {
+    expect(runCaptured(["vowels", "Ada"])).toEqual({ code: 0, out: "2\n", err: "" });
+  });
+
   it("prints its metadata as JSON", () => {
     expect(runCaptured(["info"])).toEqual({
       code: 0,
@@ -108,6 +112,7 @@ describe("run", () => {
       "trim <text>",
       "squeeze <text>",
       "palindrome <text>",
+      "vowels <text>",
       "info",
     ]) {
       expect(outcome.out).toContain(name);
@@ -209,6 +214,14 @@ describe("run", () => {
 
   it("fails on palindrome with no text", () => {
     expect(runCaptured(["palindrome"])).toEqual({
+      code: 1,
+      out: "",
+      err: "error: missing required argument 'text'\n",
+    });
+  });
+
+  it("fails on vowels with no text", () => {
+    expect(runCaptured(["vowels"])).toEqual({
       code: 1,
       out: "",
       err: "error: missing required argument 'text'\n",
