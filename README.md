@@ -25,7 +25,7 @@ adds one small increment.
 
 ## Overview
 
-The program, `vergil-fixture-ts-app`, has fifteen subcommands:
+The program, `vergil-fixture-ts-app`, has sixteen subcommands:
 
 | Command                | Prints                                    |
 | ---------------------- | ----------------------------------------- |
